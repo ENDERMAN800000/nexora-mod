@@ -1,0 +1,19 @@
+{
+	"geode": "v6.2.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "juan.nexora",
+	"name": "Nexora",
+	"version": "v1.1.4",
+	"developer": "Juan",
+	"description": "Nexora Auto Deco inside the editor: decorate your level in one of 1002 styles.",
+	"settings": {
+		"nexora-folder": {
+			"type": "string",
+			"name": "Nexora folder",
+			"description": "The folder that has Nexora.exe and the \"app\" folder, for example C:\\Users\\you\\Desktop\\Nexora",
+			"default": ""
+		}
+	}
+}

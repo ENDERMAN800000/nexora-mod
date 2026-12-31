@@ -1,0 +1,32 @@
+NEXORA PARA GEODE (opcion A) - como compilarlo en GitHub
+
+QUE HACE
+  En el editor de Geometry Dash, en el menu de pausa, aparece un boton "Nexora". Elegis el grupo, el estilo,
+  el detalle (low / medium / high / ultra), las animaciones y si queres Pixel art, y tocas "Decorate".
+  El mod usa el motor de Nexora (tu carpeta de Nexora 1.1.4) y deja el resultado en un nivel NUEVO,
+  "<nombre> (Nexora)", arriba de todo en tus niveles creados. Tu nivel no se toca.
+  El detalle Ultra y los estilos Hyperreal necesitan Nexora Pro activado en la app (si no, el mod te avisa).
+
+LO QUE NECESITAS
+  - Geometry Dash 2.2091 con Geode instalado (geode-sdk.org).
+  - Nexora 1.1.4 en tu compu (la carpeta con Nexora.exe y la carpeta "app").
+  - Python 3.11 a 3.15 de 64 bits (el mismo que usa Nexora).
+
+COMPILARLO EN GITHUB (una sola vez, y cada vez que cambie el codigo)
+  1. Entra a github.com e inicia sesion (o crea una cuenta).
+  2. Arriba a la derecha: "+" -> "New repository". Nombre: nexora-geode. Puede ser privado. "Create repository".
+  3. En el repositorio nuevo: "uploading an existing file" (o "Add file" -> "Upload files").
+     Arrastra TODO lo que hay dentro de esta carpeta (src, .github, mod.json, CMakeLists.txt, ...).
+     OJO: la carpeta ".github" esta oculta en Windows; si no la ves, activa "Elementos ocultos" en el Explorador.
+     Abajo: "Commit changes".
+  4. Anda a la pestana "Actions". Vas a ver "Build Nexora mod" corriendo (tarda unos minutos).
+     Si no arranca solo: "Build Nexora mod" -> "Run workflow".
+  5. Cuando tenga el tilde verde, entra a esa ejecucion y abajo, en "Artifacts", baja "Nexora mod (.geode)".
+     Es un .zip: adentro esta juan.nexora.geode.
+  6. Copia juan.nexora.geode a la carpeta de Geometry Dash: ...\Geometry Dash\geode\mods\
+  7. Abri GD. En Geode -> Mods -> Nexora -> Settings, en "Nexora folder" pega la ruta de tu carpeta de Nexora
+     (por ejemplo C:\Users\Juan\Desktop\Nexora).
+
+SI ALGO FALLA
+  - Si GitHub muestra una X roja en Actions, abri la ejecucion, copia el error y pasamelo.
+  - Si en el juego dice que no encuentra Nexora o Python, revisa la ruta en los Settings del mod.
